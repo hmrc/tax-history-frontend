@@ -1,5 +1,6 @@
 ThisBuild / scalaVersion := "3.7.3"
 ThisBuild / majorVersion := 3
+ThisBuild / dependencyOverrides ++= AppDependencies.overrides
 
 lazy val microservice = Project("tax-history-frontend", file("."))
   .enablePlugins(PlayScala, SbtDistributablesPlugin)
